@@ -1,0 +1,13 @@
+{
+  "name": "ai-search",
+  "version": "1.0.0",
+  "description": "A small search API built for AI agents: web search results and clean page text as JSON.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
