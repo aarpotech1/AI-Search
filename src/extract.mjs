@@ -1,6 +1,6 @@
 import { decodeEntities } from './html.mjs';
 
-const UA = 'Mozilla/5.0 (compatible; AISearch/1.0)';
+const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 
 export async function extractPage(targetUrl, maxChars = 8000) {
   let u;
@@ -16,8 +16,9 @@ export async function extractPage(targetUrl, maxChars = 8000) {
   const res = await fetch(u.toString(), {
     headers: {
       'User-Agent': UA,
-      Accept: 'text/html,text/plain;q=0.9,*/*;q=0.5',
+      Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
       'Accept-Language': 'en-US,en;q=0.9',
+      'Accept-Encoding': 'identity',
     },
     redirect: 'follow',
     signal: AbortSignal.timeout(15000),
